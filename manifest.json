@@ -1,0 +1,57 @@
+
+{
+  "id": "/",
+  "name": "GameShelf Pro",
+  "short_name": "GameShelf Pro",
+  "description": "A private, offline-first home for your game collection.",
+  "lang": "en",
+  "dir": "ltr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "prefer_related_applications": false,
+  "background_color": "#10121a",
+  "theme_color": "#10121a",
+  "categories": [
+    "games",
+    "utilities"
+  ],
+  "icons": [
+    {
+      "src": "https://symphonious-crepe-f90b1c.netlify.app/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://symphonious-crepe-f90b1c.netlify.app/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/screenshots/gameshelf-dashboard.png",
+      "sizes": "1920x1080",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "GameShelf Pro dashboard"
+    },
+    {
+      "src": "/screenshots/gameshelf-library.png",
+      "sizes": "1920x1080",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "GameShelf Pro game library"
+    },
+    {
+      "src": "/screenshots/gameshelf-statistics.png",
+      "sizes": "1920x1080",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "GameShelf Pro statistics"
+    }
+  ]
+}
